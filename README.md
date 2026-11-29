@@ -28,6 +28,7 @@ To provide a comprehensive directory of online tools that help people accomplish
 ### Calculators and Math
 
 * [Calcuria](https://calcuria.com/) - Comprehensive online calculator with scientific, financial, and unit conversion capabilities.
+* [ToolTaply](https://tooltaply.com/) - 186 free online tools: calculators, converters, text tools, and PDF/image tools, all running in the browser with no signup.
 
 ### Text and Writing
 
