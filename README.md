@@ -28,6 +28,7 @@ To provide a comprehensive directory of online tools that help people accomplish
 ### Calculators and Math
 
 * [Calcuria](https://calcuria.com/) - Comprehensive online calculator with scientific, financial, and unit conversion capabilities.
+* [ToolNest Zone](https://toolnestzone.com) - Free browser-based calculators and everyday tools; no sign-up required.
 
 ### Text and Writing
 
