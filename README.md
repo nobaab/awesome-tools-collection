@@ -28,6 +28,7 @@ To provide a comprehensive directory of online tools that help people accomplish
 ### Calculators and Math
 
 * [Calcuria](https://calcuria.com/) - Comprehensive online calculator with scientific, financial, and unit conversion capabilities.
+* [Social Booster Up Engagement Rate Calculator](https://socialboosterup.com/tools/engagement-rate-calculator/) - Calculates engagement rate from followers, average likes, and average comments for social media posts.
 
 ### Text and Writing
 
