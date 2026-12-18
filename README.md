@@ -20,6 +20,7 @@ To provide a comprehensive directory of online tools that help people accomplish
 * [Image Tools](#image-tools)
 * [Calculators and Math](#calculators-and-math)
 * [Text and Writing](#text-and-writing)
+* [Utilities](#utilities)
 
 ### Image Tools
 
@@ -32,6 +33,10 @@ To provide a comprehensive directory of online tools that help people accomplish
 ### Text and Writing
 
 * [PCNotepad](https://pcnotepad.com/) - Simple, clean online notepad for quick text editing and note-taking without any distractions.
+
+### Utilities
+
+* [Social Booster Up Hashtag Generator](https://socialboosterup.com/tools/hashtag-generator/) - Generates relevant hashtags from a keyword or topic for TikTok, Instagram, and YouTube.
 
 ---
 
