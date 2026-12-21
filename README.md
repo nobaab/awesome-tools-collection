@@ -28,6 +28,7 @@ To provide a comprehensive directory of online tools that help people accomplish
 ### Calculators and Math
 
 * [Calcuria](https://calcuria.com/) - Comprehensive online calculator with scientific, financial, and unit conversion capabilities.
+* [Elegant Life Calculators](https://elegantlifeguides.com/calculators/) - Free calculators for home, money and everyday decisions.
 
 ### Text and Writing
 
