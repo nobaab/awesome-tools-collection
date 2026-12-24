@@ -70,4 +70,3 @@ To the extent possible under law, the contributors have waived all copyright and
 If you find this collection useful, please consider giving it a ⭐ on GitHub and sharing it with others!
 
 **Maintained with ❤️ by the community**
-* [YardFigure](https://yardfigure.netlify.app/) - Free construction calculators (concrete, fence, tile, 
