@@ -28,6 +28,7 @@ To provide a comprehensive directory of online tools that help people accomplish
 ### Calculators and Math
 
 * [Calcuria](https://calcuria.com/) - Comprehensive online calculator with scientific, financial, and unit conversion capabilities.
+* [SqFeetCalculatorPro](https://sqfeetcalculatorpro.com/) - Free square footage calculator for rooms and odd shapes, with multi-room totals and flooring, tile and paint material estimates including waste and box counts.
 
 ### Text and Writing
 
